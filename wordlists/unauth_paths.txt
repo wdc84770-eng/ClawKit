@@ -1,0 +1,131 @@
+# 未授权访问检测字典
+# 格式: 路径 | [可选]匹配关键字(逗号分隔)
+
+# ===== Spring Boot Actuator =====
+actuator
+actuator/health | status
+actuator/env | propertySources
+actuator/mappings | mappings
+actuator/beans | beans
+actuator/configprops | configprops
+actuator/info
+actuator/metrics | names
+actuator/loggers | levels
+actuator/heapdump
+actuator/threaddump
+actuator/gateway/routes
+
+# ===== Swagger / OpenAPI =====
+swagger-ui.html | Swagger UI
+swagger-resources | swaggerVersion
+swagger-resources/configuration/ui
+v2/api-docs | swagger
+v3/api-docs | openapi
+api-docs
+api.html
+doc.html | Knife4j
+
+# ===== Druid =====
+druid/index.html | Druid Stat Index
+druid/login.html
+druid/websession.html
+druid/datasource.html
+druid/sql.html
+druid/spring.html
+
+# ===== 配置文件泄露 =====
+.env | APP_KEY
+.env.backup
+.env.local
+.git/config | [core]
+.git/HEAD | ref:
+.git/index
+.DS_Store
+.svn/entries
+WEB-INF/web.xml | </web-app>
+WEB-INF/classes/application.properties
+WEB-INF/classes/application.yml
+config/application.properties
+config/application.yml
+application.properties
+application.yml
+
+# ===== 备份文件泄露 =====
+web.config.bak
+web.config.old
+web.config~
+config.php.bak
+config.php.old
+config.php~
+database.yml.bak
+wp-config.php.bak
+wp-config.php.old
+index.php.bak
+index.html.bak
+backup.zip
+backup.tar.gz
+backup.sql
+db_backup.sql
+dump.sql
+
+# ===== 调试/测试页面 =====
+phpinfo.php | PHP Version
+info.php
+test.php
+debug/
+debug/default
+test/
+demo/
+phpmyadmin/
+phpMyAdmin/
+adminer.php
+db.php
+sql.php
+
+# ===== 管理后台 =====
+admin/
+administrator/
+manager/html
+manager/status
+host-manager/html
+console/ | H2 Console
+jmx-console/
+jolokia/
+solr/
+solr/admin/
+jenkins/
+jenkins/script
+nexus/
+nacos/
+dolphinscheduler/
+xxl-job-admin/
+sentinel/
+skywalking/
+
+# ===== 云原生/DevOps =====
+api/v1/namespaces | items
+metrics
+health
+prometheus
+grafana/
+kubernetes-dashboard/
+
+# ===== 其他常见未授权 =====
+server-status | Server Status
+server-info | Server Information
+status
+cgi-bin/
+.cgi
+ws/
+websocket
+soap/
+wcf/
+zabbix/
+elasticsearch/
+kibana/
+hue/
+yarn/cluster
+spark/
+hadoop/
+ftp/
+ldap/
